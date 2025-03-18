@@ -1,5 +1,6 @@
-Welcome to the mediaMonitoring-kel8 wiki!
-# [Tampilan Mockup](https://www.figma.com/proto/u9LqDwqa5qGeAiV6epFGDA/Mockup?node-id=0-1&t=zpVPXxiDh5B8PAbe-1)
+Welcome to the mediaMonitoring-kel8 wiki! 
+
+*[Tampilan Mockup](https://www.figma.com/proto/u9LqDwqa5qGeAiV6epFGDA/Mockup?node-id=0-1&t=zpVPXxiDh5B8PAbe-1)*
 
 # Dashboard
 ![Mockup-1](https://github.com/user-attachments/assets/f80fb5e9-185f-4c52-b44a-280d813eeda1)
