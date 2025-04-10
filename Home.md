@@ -4,6 +4,7 @@ MediaScope Adalah sebuah aplikasi media monitoring yang dirancang untuk membantu
 # Fitur Aplikasi
 Page 1: Login & Signup
 * Menggunakan Email dan Password
+* Forget password
 
 ***
 
