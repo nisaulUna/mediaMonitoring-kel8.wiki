@@ -1,6 +1,8 @@
 # Deskripsi Aplikasi
 MediaScope Adalah sebuah aplikasi media monitoring yang dirancang untuk membantu pengguna dalam memantau, menganalisis, dan memahami berbagai informasi yang tersebar di media digital.
 
+Penggunaan fitur utama aplikasi dengan memasukkan satu kata kunci (keyword) yang ingin dicari. Setelah kata kunci dimasukkan, sistem akan mencari dan mengumpulkan data dari berbagai platform media digital. Hasil pencarian berupa kalimat atau paragraf yang mengandung kata kunci tersebut.
+
 # Fitur Aplikasi
 Page 1: Login & Signup
 * Menggunakan Email dan Password
