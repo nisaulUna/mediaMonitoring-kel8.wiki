@@ -31,3 +31,6 @@ Page 4: Hasil Pencarian (Analisis Media)
 Page 5: Report (Laporan Project)
 * Riwayat semua project yang pernah dibuat pengguna
 * Filter rentang waktu project (tanggal, bulan, tahun)
+
+# Referensi Aplikasi
+[Brand24](https://brand24.com/)
