@@ -9,8 +9,7 @@ Page 1: Login & Signup
 
 Page 2: Dashboard
 * Tampilan overview beberapa project terakhir yang dibuka oleh pengguna
-* Statistik singkat per project: total mentions, top 3 platform, sentimen overview
-* Notifikasi terbaru dari sistem
+* Statistik singkat project: total mentions, top platform, sentimen overview
 
 ***
 
