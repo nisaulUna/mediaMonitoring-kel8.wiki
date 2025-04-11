@@ -12,4 +12,11 @@
 # Main Page
 ![Main Page](https://github.com/user-attachments/assets/8ae74ebd-4dba-4aad-971a-ad4696fbb4d7)
 
+# User Profile
+![Profile](https://github.com/user-attachments/assets/6a280a37-de0b-4326-b248-3ad132b03d7a)
+
+# Report
+![Report](https://github.com/user-attachments/assets/0a9ef71a-1183-4d3a-a630-4052964a25e1)
+
+
 
