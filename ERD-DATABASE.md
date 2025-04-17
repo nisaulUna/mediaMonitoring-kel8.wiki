@@ -1,6 +1,6 @@
 # [ERD Database](https://drive.google.com/file/d/14ZOgrXJ8qWR4njweG24kgczrVu1Y13g0/view?usp=sharing)
 
-![mediaMonitoring_ERD_kel8 drawio](https://github.com/user-attachments/assets/f0a9c478-d5eb-412a-be7a-a135ec1c2084)
+![mediaMonitoring_ERD_kel8 drawio (2)](https://github.com/user-attachments/assets/bf4bef10-5c1f-4f99-8ef8-88581ff6c822)
 
 ## Penjelasan Kegunaan Tabel
 1.  user : menyimpan data pengguna. Pengguna dibedakan menjadi dua peran (admin/user).
